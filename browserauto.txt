@@ -1,13 +1,10 @@
 System.setProperty("webdriver.chrome.driver","C:\\C driver\\chromedriver.exe");
 WebDriver d=new ChromeDriver();
-d.get("https://www.nykaa.com/");
+d.get("https://www.amazon.com/");
 System.out.println(d.getTitle());
 System.out.println(d.getCurrentUrl());
-System.out.println(d.getPageSource());
 int tlen=d.getTitle().length();
 int ulen=d.getCurrentUrl().length();
-int plen=d.getPageSource().length();
 System.out.println("length of the title ----> "+tlen);
 System.out.println("length of the url ----> "+ulen);
-System.out.println("length of the pagesource ----> " +plen);
-d.close();
+d.quit();
